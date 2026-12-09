@@ -1,6 +1,6 @@
 # ¡Hola! Soy Ander 👋
 
-Estudio **1.º del doble grado superior DAM + DAW** (Desarrollo de Aplicaciones Multiplataforma y Web) en modalidad online. Aprendo programando, y aquí subo los retos y proyectos que hago en clase.
+Estudio **1.º del doble grado superior DAM + DAW** (Desarrollo de Aplicaciones Multiplataforma y Web) en modalidad online. Aprendo programando, y aquí subo los retos y proyectos que hago en clase y también los míos propios.
 
 - 📚 Ahora mismo aprendo **C#**, **bases de datos con MySQL**, **HTML, CSS y XML** y **Git**.
 - 🌐 Mi portfolio: [andertxo12.github.io](https://andertxo12.github.io)
